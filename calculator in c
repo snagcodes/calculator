@@ -1,0 +1,40 @@
+#include <stdio.h>
+
+int add(int a, int b){
+    return a+b;
+}
+int sub (int a, int b){
+    return a-b;
+}
+int mul (int a, int b){
+    return a*b;
+}
+float div (int a , int b){
+    return a/b;
+}
+int main(){
+    int a ,b , choice;
+    printf("enter 2 number");
+    scanf("%d %d", &a,&b);
+
+printf("1.add\n2.sub\n3.mu\n4.div\n");
+printf("enter choice");
+scanf("%d",&choice);
+
+if (choice==1){
+printf("result = %d",add(a,b));
+}
+else if(choice==2){
+    printf("result= %d",sub(a,b));
+}
+else if(choice==3){
+    printf("result=%d",mul(a,b));
+}
+else if(choice=4){
+    printf("result = %.2f ",div(a,b));
+}
+else{
+    printf("wrong choice");
+}
+    return 0;
+}
